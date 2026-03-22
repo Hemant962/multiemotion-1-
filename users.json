@@ -1,0 +1,49 @@
+[
+  {
+    "username": "black",
+    "password": "$2a$10$ZpOGRm0YHQ3NtRGWd9Kgbe19EcL1DtPCb1GV1MItptU3S3FzGdVxa",
+    "spotifyAccessToken": null,
+    "spotifyRefreshToken": null
+  },
+  {
+    "username": "blackja",
+    "password": "$2a$10$sRdZ0RAmJVuBsx97.LWoWettIvQRFxPf9E0P6CTyIsobTTFq7QNgu",
+    "spotifyAccessToken": null,
+    "spotifyRefreshToken": null
+  },
+  {
+    "username": "sam",
+    "email": "sam@gmail.com",
+    "password": "$2a$10$I3ptwnel4L4HOHS3Mcs1uOVsCgHdjO/cURE81aflUw8MSqntyQSuS",
+    "spotifyAccessToken": null,
+    "spotifyRefreshToken": null
+  },
+  {
+    "username": "nithiya",
+    "email": "nithiya@gmail.com",
+    "password": "$2a$10$QE9GNYyU8Gj1hU2LOa66KuFOteXdTJL9jjuG/KYOIkRWZ/uu5Gzt2",
+    "spotifyAccessToken": null,
+    "spotifyRefreshToken": null
+  },
+  {
+    "username": "lakshmi",
+    "email": "lakshmi@gmail.com",
+    "password": "$2a$10$IT07bgmwflMgn7uc.7EhCes.5DUAPFEWUPEOc6WCSNgfR3f2V49.q",
+    "spotifyAccessToken": null,
+    "spotifyRefreshToken": null
+  },
+  {
+    "username": "jeeva",
+    "email": "jeeva@gmail.com",
+    "password": "$2a$10$6AX/yOE5W68KoDDBWL7LxeybghOsfIIJLbIk8bxiauhecRFoZ6JRe",
+    "spotifyAccessToken": null,
+    "spotifyRefreshToken": null
+  },
+  {
+    "username": "hemanth",
+    "email": "Hemanth96296@gmail.com",
+    "password": "$2a$10$O3P6LbppgaZnYS/KgK1F8.VoKtismXQdhzQ/BIy9SLsvtf5o62T2i",
+    "spotifyAccessToken": null,
+    "spotifyRefreshToken": null
+  }
+]
